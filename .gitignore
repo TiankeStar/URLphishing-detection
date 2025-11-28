@@ -1,0 +1,30 @@
+PhiUSIIL_Phishing_URL_Dataset.csv
+# 依赖项
+venv/
+*.pyc
+__pycache__/
+node_modules/
+
+# 日志文件
+*.log
+logs/
+
+# 数据集（如果不需要版本控制）
+data/raw/
+data/processed/
+
+# 模型文件
+models/*.onnx
+models/*.pth
+
+# 环境变量
+.env
+*.env.local
+
+# IDE 文件
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.bak
