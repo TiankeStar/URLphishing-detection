@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>钓鱼URL检测</title>
+  <style>
+    body { width: 350px; padding: 20px; font-family: Arial; }
+    .input-box { margin-bottom: 15px; }
+    input { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+    button { width: 100%; padding: 10px; background: #4285f4; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #3367d6; }
+    .result { margin-top: 15px; padding: 10px; border-radius: 4px; display: none; }
+    .phish { background: #ffebee; color: #b71c1c; }
+    .safe { background: #e8f5e9; color: #2e7d32; }
+    .error { background: #fff3e0; color: #ff8f00; }
+  </style>
+</head>
+<body>
+  <div class="input-box">
+    <label>输入待检测URL：</label>
+    <input type="text" id="url-input" placeholder="如：http://github.com">
+  </div>
+  <button id="detect-btn">开始检测</button>
+  <div id="result" class="result"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
